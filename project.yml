@@ -1,0 +1,27 @@
+name: PenLog
+options:
+  bundleIdPrefix: com.riptidesupplies
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  PenLog:
+    type: application
+    platform: iOS
+    sources: [PenLog]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.riptidesupplies.penlog
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1"
+        SWIFT_VERSION: "5.0"
+        ENABLE_PREVIEWS: NO
+    info:
+      path: PenLog/Info.plist
+      properties:
+        CFBundleDisplayName: PenLog
+        NSBluetoothAlwaysUsageDescription: PenLog connects to your injection pen to log doses automatically.
+        UIBackgroundModes: [bluetooth-central]
+        UILaunchScreen: {}
+        UIApplicationSupportsIndirectInputEvents: true
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
